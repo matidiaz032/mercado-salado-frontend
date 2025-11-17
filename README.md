@@ -230,7 +230,7 @@ export default async function MyPage() {
 ## 📅 Roadmap
 
 Podés ver el estado actual del desarrollo en la pestaña **Projects**:  
-📌 [Ver proyecto de tareas](https://github.com/matidiaz032/mercado-salado-frontend/projects)
+📌 [Ver proyecto de tareas](https://github.com/users/matidiaz032/projects/1)
 
 ---
 
